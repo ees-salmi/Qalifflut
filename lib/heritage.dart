@@ -48,8 +48,70 @@ class Pc extends Machine{
   }
 
    @override
-     String toString() {
+    String toString() {
         return 'PC(marque : $marquee, model: $model ,prix: $prix)';
-     }
+    }
  
+}
+
+class Vehicule {
+    void demarrer(){}
+    void arreter() {}
+}
+
+class Voiture implements Vehicule{
+    @override
+    void demarrer(){
+        print("c l demarage d une voiture");
+    }
+
+    @override
+    void arreter(){
+        print("l arret d une voiture");
+    }
+}
+
+class Moto implements Vehicule {
+    @override
+    void demarrer(){
+        print("c l demarage d un moto");
+    }
+
+    @override
+    void arreter(){
+        print("l arret d une moto");
+    }
+}
+
+abstract class Forme{
+
+    double calculerSurface();
+}
+
+class Triangle extends Forme {
+    double bases;
+    double hauteur;
+
+    Triangle(this.bases, this.hauteur);
+
+    @override
+    double calculerSurface(){
+        var surface = (this.hauteur * this.bases ) / 2 ;
+        return surface ;
+    }
+
+}
+
+class Point{ double x; double y;  Point(this.x, this.y);}
+
+class Cyrcle extends Forme {
+    Point center = Point(0,0);
+    double rayon ;
+    Cyrcle(this.center, this.rayon);
+
+    @override
+    double calculerSurface(){
+        var surface = 3.14 * rayon * rayon ;
+        return surface;
+    }
 }

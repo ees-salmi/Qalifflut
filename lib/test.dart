@@ -67,7 +67,7 @@ void main() {
 
   var car = Car(300000,"Audi","A12");
 
-  print(car);*/
+  print(car);
   var pc1 = Pc("ASUS", "Zenbook DUO", 22000, 300);
   var pc2 = Pc("HP", "elitebook", 2000, 2);
   var pc3 = Pc("DELL", "DELL mini", 3000, 3);
@@ -79,10 +79,32 @@ void main() {
     print(pc);
   });
 
+    List<Vehicule> cars = [];
+
+    Vehicule v1 = Voiture();
+    Vehicule m1 = Moto();
+
+    List<Vehicule> = [v1,m1];
+
+    v1.demarrer();
+    m1.demarrer();*/
+
+    Forme triangle = Triangle(20.5,20);
+    var centre = Point(2,4) ;
+    Forme cyrcle = Cyrcle(centre,20);
+
+    print(triangle.calculerSurface());
+    print(cyrcle.calculerSurface());
+
 
   // créer une classe machine : marque model prix et pois
   // puis créer classe PC qui hérite de la class machine et ajouter une methode
   // pour afficher les information de la class
+
+  // créer une list (List<Machine>) des machine puis ajouter des pc avec la
+  // méthode add , afficher les élement de la list qui ont un prix superieur
+  // à 1000 et la marque HP
+  
 
 
 }

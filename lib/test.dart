@@ -56,9 +56,13 @@ void main() {
     
   }*/
 
-  var stg = Stagiare("F1234","mohamed","lot b settat",50.5);
+  var objc = CompteBancaire("MAR123",20000.0);
 
-  stg.afficherInfoStagiaire();
+  objc.afficherInfo();
+  objc.ajouterSolde(10000.0);
+  objc.retirerSolde(20000.0);
+  objc.afficherInfo();
+
 
 
 }

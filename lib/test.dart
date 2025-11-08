@@ -1,5 +1,7 @@
 import 'classes.dart';
 import 'types.dart';
+import 'heritage.dart';
+
 class Student {
   String name = "";
   int age = 0 ;
@@ -54,7 +56,7 @@ void main() {
             print(groupe1[i]);
         }
     
-  }*/
+  }
 
   var objc = CompteBancaire("MAR123",20000.0);
 
@@ -63,6 +65,24 @@ void main() {
   objc.retirerSolde(20000.0);
   objc.afficherInfo();
 
+  var car = Car(300000,"Audi","A12");
+
+  print(car);*/
+  var pc1 = Pc("ASUS", "Zenbook DUO", 22000, 300);
+  var pc2 = Pc("HP", "elitebook", 2000, 2);
+  var pc3 = Pc("DELL", "DELL mini", 3000, 3);
+  pc1.afficher();
+
+  var listpc = [pc1,pc2,pc3] ;
+  
+  listpc.forEach((pc) {
+    print(pc);
+  });
+
+
+  // créer une classe machine : marque model prix et pois
+  // puis créer classe PC qui hérite de la class machine et ajouter une methode
+  // pour afficher les information de la class
 
 
 }

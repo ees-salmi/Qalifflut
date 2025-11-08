@@ -104,6 +104,10 @@ void main() {
   // créer une list (List<Machine>) des machine puis ajouter des pc avec la
   // méthode add , afficher les élement de la list qui ont un prix superieur
   // à 1000 et la marque HP
+
+  // créer une class abstraite maison, avec méthode contruire
+  // créer deux classes appartement et villa qui hérite depuis classe maison
+  // redéfinir la méthode contruire dans les deux classes
   
 
 
